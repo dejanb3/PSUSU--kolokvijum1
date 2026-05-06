@@ -1,7 +1,5 @@
 # PSUSU--kolokvijum1
 
-## Fajlovi na master grani
-
 ## Pokretanje testova i code coverage
 
 Brisanje starih i dodavanje novih test coverage-a:
