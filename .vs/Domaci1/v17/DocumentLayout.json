@@ -1,0 +1,250 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7782EA55-FD12-4B8A-A6AC-0C29F3B5BCB0}|Domaci1.Tests\\Domaci1.Tests.csproj|c:\\users\\korisnik\\onedrive\\desktop\\klk1\\domaci1\\domaci1.tests\\testresults\\2c749f28-8559-4083-a6be-47086233a0b8\\coverage.cobertura.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{7782EA55-FD12-4B8A-A6AC-0C29F3B5BCB0}|Domaci1.Tests\\Domaci1.Tests.csproj|solutionrelative:domaci1.tests\\testresults\\2c749f28-8559-4083-a6be-47086233a0b8\\coverage.cobertura.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10EF6E7C-50A0-4467-B17A-4D660BEC75C5}|Domaci1\\Domaci1.csproj|c:\\users\\korisnik\\onedrive\\desktop\\klk1\\domaci1\\domaci1\\job.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10EF6E7C-50A0-4467-B17A-4D660BEC75C5}|Domaci1\\Domaci1.csproj|solutionrelative:domaci1\\job.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10EF6E7C-50A0-4467-B17A-4D660BEC75C5}|Domaci1\\Domaci1.csproj|c:\\users\\korisnik\\onedrive\\desktop\\klk1\\domaci1\\domaci1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10EF6E7C-50A0-4467-B17A-4D660BEC75C5}|Domaci1\\Domaci1.csproj|solutionrelative:domaci1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\bin\\Debug\\net8.0\\output\\report_2.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Domaci1\\bin\\Debug\\net8.0\\output\\report_2.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\bin\\Debug\\net8.0\\SystemConfig.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Domaci1\\bin\\Debug\\net8.0\\SystemConfig.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7782EA55-FD12-4B8A-A6AC-0C29F3B5BCB0}|Domaci1.Tests\\Domaci1.Tests.csproj|c:\\users\\korisnik\\onedrive\\desktop\\klk1\\domaci1\\domaci1.tests\\processingsystemtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7782EA55-FD12-4B8A-A6AC-0C29F3B5BCB0}|Domaci1.Tests\\Domaci1.Tests.csproj|solutionrelative:domaci1.tests\\processingsystemtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10EF6E7C-50A0-4467-B17A-4D660BEC75C5}|Domaci1\\Domaci1.csproj|c:\\users\\korisnik\\onedrive\\desktop\\klk1\\domaci1\\domaci1\\defaultjobexecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10EF6E7C-50A0-4467-B17A-4D660BEC75C5}|Domaci1\\Domaci1.csproj|solutionrelative:domaci1\\defaultjobexecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10EF6E7C-50A0-4467-B17A-4D660BEC75C5}|Domaci1\\Domaci1.csproj|c:\\users\\korisnik\\onedrive\\desktop\\klk1\\domaci1\\domaci1\\ijobexecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10EF6E7C-50A0-4467-B17A-4D660BEC75C5}|Domaci1\\Domaci1.csproj|solutionrelative:domaci1\\ijobexecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10EF6E7C-50A0-4467-B17A-4D660BEC75C5}|Domaci1\\Domaci1.csproj|c:\\users\\korisnik\\onedrive\\desktop\\klk1\\domaci1\\domaci1\\processingsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10EF6E7C-50A0-4467-B17A-4D660BEC75C5}|Domaci1\\Domaci1.csproj|solutionrelative:domaci1\\processingsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10EF6E7C-50A0-4467-B17A-4D660BEC75C5}|Domaci1\\Domaci1.csproj|c:\\users\\korisnik\\onedrive\\desktop\\klk1\\domaci1\\domaci1\\jobstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10EF6E7C-50A0-4467-B17A-4D660BEC75C5}|Domaci1\\Domaci1.csproj|solutionrelative:domaci1\\jobstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10EF6E7C-50A0-4467-B17A-4D660BEC75C5}|Domaci1\\Domaci1.csproj|c:\\users\\korisnik\\onedrive\\desktop\\klk1\\domaci1\\domaci1\\jobhandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10EF6E7C-50A0-4467-B17A-4D660BEC75C5}|Domaci1\\Domaci1.csproj|solutionrelative:domaci1\\jobhandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10EF6E7C-50A0-4467-B17A-4D660BEC75C5}|Domaci1\\Domaci1.csproj|c:\\users\\korisnik\\onedrive\\desktop\\klk1\\domaci1\\domaci1\\delegates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10EF6E7C-50A0-4467-B17A-4D660BEC75C5}|Domaci1\\Domaci1.csproj|solutionrelative:domaci1\\delegates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\bin\\Debug\\net8.0\\report_0.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Domaci1\\bin\\Debug\\net8.0\\report_0.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\bin\\Debug\\net8.0\\output\\report_0.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Domaci1\\bin\\Debug\\net8.0\\output\\report_0.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "coverage.cobertura.xml",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1.Tests\\TestResults\\2c749f28-8559-4083-a6be-47086233a0b8\\coverage.cobertura.xml",
+              "RelativeDocumentMoniker": "Domaci1.Tests\\TestResults\\2c749f28-8559-4083-a6be-47086233a0b8\\coverage.cobertura.xml",
+              "ToolTip": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1.Tests\\TestResults\\2c749f28-8559-4083-a6be-47086233a0b8\\coverage.cobertura.xml",
+              "RelativeToolTip": "Domaci1.Tests\\TestResults\\2c749f28-8559-4083-a6be-47086233a0b8\\coverage.cobertura.xml",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-05-04T19:14:03.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "report_2.xml",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\bin\\Debug\\net8.0\\output\\report_2.xml",
+              "RelativeDocumentMoniker": "Domaci1\\bin\\Debug\\net8.0\\output\\report_2.xml",
+              "ToolTip": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\bin\\Debug\\net8.0\\output\\report_2.xml",
+              "RelativeToolTip": "Domaci1\\bin\\Debug\\net8.0\\output\\report_2.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-05-04T18:53:12.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\Program.cs",
+              "RelativeDocumentMoniker": "Domaci1\\Program.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\Program.cs",
+              "RelativeToolTip": "Domaci1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T12:37:57.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Job.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\Job.cs",
+              "RelativeDocumentMoniker": "Domaci1\\Job.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\Job.cs",
+              "RelativeToolTip": "Domaci1\\Job.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T17:31:16.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SystemConfig.xml",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\bin\\Debug\\net8.0\\SystemConfig.xml",
+              "RelativeDocumentMoniker": "Domaci1\\bin\\Debug\\net8.0\\SystemConfig.xml",
+              "ToolTip": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\bin\\Debug\\net8.0\\SystemConfig.xml",
+              "RelativeToolTip": "Domaci1\\bin\\Debug\\net8.0\\SystemConfig.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-05-04T18:53:17.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProcessingSystemTests.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1.Tests\\ProcessingSystemTests.cs",
+              "RelativeDocumentMoniker": "Domaci1.Tests\\ProcessingSystemTests.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1.Tests\\ProcessingSystemTests.cs",
+              "RelativeToolTip": "Domaci1.Tests\\ProcessingSystemTests.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T17:31:52.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DefaultJobExecutor.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\DefaultJobExecutor.cs",
+              "RelativeDocumentMoniker": "Domaci1\\DefaultJobExecutor.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\DefaultJobExecutor.cs",
+              "RelativeToolTip": "Domaci1\\DefaultJobExecutor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T17:30:56.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "JobStats.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\JobStats.cs",
+              "RelativeDocumentMoniker": "Domaci1\\JobStats.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\JobStats.cs",
+              "RelativeToolTip": "Domaci1\\JobStats.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T17:31:22.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProcessingSystem.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\ProcessingSystem.cs",
+              "RelativeDocumentMoniker": "Domaci1\\ProcessingSystem.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\ProcessingSystem.cs",
+              "RelativeToolTip": "Domaci1\\ProcessingSystem.cs",
+              "ViewState": "AgIAACsBAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T17:31:25.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "JobHandle.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\JobHandle.cs",
+              "RelativeDocumentMoniker": "Domaci1\\JobHandle.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\JobHandle.cs",
+              "RelativeToolTip": "Domaci1\\JobHandle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T17:31:20.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IJobExecutor.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\IJobExecutor.cs",
+              "RelativeDocumentMoniker": "Domaci1\\IJobExecutor.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\IJobExecutor.cs",
+              "RelativeToolTip": "Domaci1\\IJobExecutor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T17:31:06.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Delegates.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\Delegates.cs",
+              "RelativeDocumentMoniker": "Domaci1\\Delegates.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\Delegates.cs",
+              "RelativeToolTip": "Domaci1\\Delegates.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T17:31:02.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "report_0.xml",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\bin\\Debug\\net8.0\\report_0.xml",
+              "RelativeDocumentMoniker": "Domaci1\\bin\\Debug\\net8.0\\report_0.xml",
+              "ToolTip": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\bin\\Debug\\net8.0\\report_0.xml",
+              "RelativeToolTip": "Domaci1\\bin\\Debug\\net8.0\\report_0.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-05-04T17:25:49.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "report_0.xml",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\bin\\Debug\\net8.0\\output\\report_0.xml",
+              "RelativeDocumentMoniker": "Domaci1\\bin\\Debug\\net8.0\\output\\report_0.xml",
+              "ToolTip": "C:\\Users\\Korisnik\\OneDrive\\Desktop\\klk1\\Domaci1\\Domaci1\\bin\\Debug\\net8.0\\output\\report_0.xml",
+              "RelativeToolTip": "Domaci1\\bin\\Debug\\net8.0\\output\\report_0.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-05-04T13:36:12.168Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

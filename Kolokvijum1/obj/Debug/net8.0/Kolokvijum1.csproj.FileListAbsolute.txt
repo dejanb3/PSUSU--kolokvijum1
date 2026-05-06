@@ -1,0 +1,15 @@
+C:\Users\Dejan\Desktop\Kolokvijum1\Kolokvijum1\Kolokvijum1\bin\Debug\net8.0\SystemConfig.xml
+C:\Users\Dejan\Desktop\Kolokvijum1\Kolokvijum1\Kolokvijum1\bin\Debug\net8.0\Kolokvijum1.exe
+C:\Users\Dejan\Desktop\Kolokvijum1\Kolokvijum1\Kolokvijum1\bin\Debug\net8.0\Kolokvijum1.deps.json
+C:\Users\Dejan\Desktop\Kolokvijum1\Kolokvijum1\Kolokvijum1\bin\Debug\net8.0\Kolokvijum1.runtimeconfig.json
+C:\Users\Dejan\Desktop\Kolokvijum1\Kolokvijum1\Kolokvijum1\bin\Debug\net8.0\Kolokvijum1.dll
+C:\Users\Dejan\Desktop\Kolokvijum1\Kolokvijum1\Kolokvijum1\bin\Debug\net8.0\Kolokvijum1.pdb
+C:\Users\Dejan\Desktop\Kolokvijum1\Kolokvijum1\Kolokvijum1\obj\Debug\net8.0\Kolokvijum1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dejan\Desktop\Kolokvijum1\Kolokvijum1\Kolokvijum1\obj\Debug\net8.0\Kolokvijum1.AssemblyInfoInputs.cache
+C:\Users\Dejan\Desktop\Kolokvijum1\Kolokvijum1\Kolokvijum1\obj\Debug\net8.0\Kolokvijum1.AssemblyInfo.cs
+C:\Users\Dejan\Desktop\Kolokvijum1\Kolokvijum1\Kolokvijum1\obj\Debug\net8.0\Kolokvijum1.csproj.CoreCompileInputs.cache
+C:\Users\Dejan\Desktop\Kolokvijum1\Kolokvijum1\Kolokvijum1\obj\Debug\net8.0\Kolokvijum1.dll
+C:\Users\Dejan\Desktop\Kolokvijum1\Kolokvijum1\Kolokvijum1\obj\Debug\net8.0\refint\Kolokvijum1.dll
+C:\Users\Dejan\Desktop\Kolokvijum1\Kolokvijum1\Kolokvijum1\obj\Debug\net8.0\Kolokvijum1.pdb
+C:\Users\Dejan\Desktop\Kolokvijum1\Kolokvijum1\Kolokvijum1\obj\Debug\net8.0\Kolokvijum1.genruntimeconfig.cache
+C:\Users\Dejan\Desktop\Kolokvijum1\Kolokvijum1\Kolokvijum1\obj\Debug\net8.0\ref\Kolokvijum1.dll
